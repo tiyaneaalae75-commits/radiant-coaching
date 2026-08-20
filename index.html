@@ -1,0 +1,1080 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="color-scheme" content="dark">
+
+  <title>RADIANT — VALORANT & CS2 Coaching | Reach Radiant Faster</title>
+  <meta name="description" content="Personalized VALORANT and CS2 coaching from a Radiant player. Improve your aim, game sense, and consistency. VOD reviews, live training, and ranked improvement plans.">
+  <meta name="keywords" content="VALORANT coaching, CS2 coaching, aim training, rank improvement, VOD review, game sense, tactical shooter coaching, Radiant coach, Global Elite coach">
+  <meta name="author" content="RADIANT">
+  <meta name="robots" content="index, follow">
+  <link rel="canonical" href="https://radiant-coaching.com/">
+
+  <!-- Open Graph -->
+  <meta property="og:type" content="website">
+  <meta property="og:title" content="RADIANT — VALORANT & CS2 Coaching | Reach Radiant Faster">
+  <meta property="og:description" content="Personalized VALORANT and CS2 coaching from a Radiant player. Improve your aim, game sense, and consistency.">
+  <meta property="og:url" content="https://radiant-coaching.com/">
+  <meta property="og:site_name" content="RADIANT Coaching">
+  <meta property="og:locale" content="en_US">
+  <meta property="og:image" content="https://radiant-coaching.com/og-image.png">
+
+  <!-- Twitter Card -->
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="RADIANT — VALORANT & CS2 Coaching | Reach Radiant Faster">
+  <meta name="twitter:description" content="Personalized VALORANT and CS2 coaching from a Radiant player. Improve your aim, game sense, and consistency.">
+  <meta name="twitter:image" content="https://radiant-coaching.com/og-image.png">
+
+  <!-- Theme -->
+  <meta name="theme-color" content="#0a0a0f">
+  <meta name="apple-mobile-web-app-capable" content="yes">
+  <meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
+
+  <!-- Favicon -->
+  <link rel="icon" type="image/svg+xml" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><rect width='100' height='100' rx='20' fill='%230a0a0f'/><text x='50' y='68' font-family='Arial Black,sans-serif' font-size='52' font-weight='900' fill='%23e53935' text-anchor='middle'>R</text></svg>">
+  <link rel="apple-touch-icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><rect width='100' height='100' rx='20' fill='%230a0a0f'/><text x='50' y='68' font-family='Arial Black,sans-serif' font-size='52' font-weight='900' fill='%23e53935' text-anchor='middle'>R</text></svg>">
+
+  <link rel="stylesheet" href="styles.css">
+  <link rel="preload" href="fonts/Wrongz.ttf" as="font" type="font/ttf" crossorigin>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  <style>
+    @font-face {
+      font-family: 'Wrongz';
+      src: url('fonts/Wrongz.ttf') format('truetype');
+      font-weight: normal;
+      font-style: normal;
+    }
+  </style>
+
+  <!-- Structured Data -->
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "ProfessionalService",
+    "name": "RADIANT Coaching",
+    "description": "Personalized VALORANT and CS2 coaching from a Radiant player. Improve your aim, game sense, and consistency.",
+    "url": "https://radiant-coaching.com",
+    "priceRange": "€€",
+    "areaServed": "Worldwide",
+    "serviceType": "Game Coaching",
+    "hasOfferCatalog": {
+      "@type": "OfferCatalog",
+      "name": "Coaching Plans",
+      "itemListElement": [
+        {
+          "@type": "Offer",
+          "itemOffered": {
+            "@type": "Service",
+            "name": "Weekly Coaching",
+            "description": "3 live sessions, VOD reviews, and custom training plan for 7 days"
+          },
+          "price": "30",
+          "priceCurrency": "EUR"
+        },
+        {
+          "@type": "Offer",
+          "itemOffered": {
+            "@type": "Service",
+            "name": "Monthly Coaching",
+            "description": "Unlimited sessions, daily feedback, priority scheduling"
+          },
+          "price": "90",
+          "priceCurrency": "EUR"
+        },
+        {
+          "@type": "Offer",
+          "itemOffered": {
+            "@type": "Service",
+            "name": "Lifetime Coaching",
+            "description": "One-time payment for permanent access to all coaching features"
+          },
+          "price": "900",
+          "priceCurrency": "EUR"
+        }
+      ]
+    },
+    "aggregateRating": {
+      "@type": "AggregateRating",
+      "ratingValue": "5",
+      "reviewCount": "47"
+    }
+  }
+  </script>
+</head>
+<body>
+  <a href="#main-content" class="skip-link">Skip to main content</a>
+  <canvas id="bg-canvas" aria-hidden="true"></canvas>
+
+  <header class="header" id="header" role="banner">
+    <div class="container">
+      <a href="#" class="logo" aria-label="RADIANT - Go to homepage">
+        <span class="logo-text"><span class="logo-gold">RADI</span><span class="logo-white">ANT</span></span>
+      </a>
+      <nav class="nav" id="nav" aria-label="Main navigation">
+        <a href="#home" class="nav-link">Home</a>
+        <a href="#about" class="nav-link">About</a>
+        <a href="#services" class="nav-link">Coaching</a>
+        <a href="#pricing" class="nav-link">Pricing</a>
+        <a href="#testimonials" class="nav-link">Reviews</a>
+        <a href="#contact" class="nav-link nav-link--cta">Start Free</a>
+      </nav>
+      <button class="menu-toggle" id="menuToggle" aria-label="Toggle menu">
+        <span></span>
+        <span></span>
+        <span></span>
+      </button>
+    </div>
+  </header>
+
+  <main id="main-content">
+  <section class="hero" id="home" aria-label="Hero">
+    <div class="hero-glow"></div>
+    <div class="container hero-container">
+      <div class="hero-content">
+        <div class="hero-badge">
+          <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><polygon points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2"/></svg>
+          Trusted VALORANT & CS2 Coaching
+        </div>
+        <h1 class="hero-title">
+          Reach <span class="gradient-text">Radiant</span> Faster.
+        </h1>
+        <p class="hero-subtitle">Personalized coaching designed to improve your aim, decision making and consistency while climbing ranked.</p>
+        <div class="hero-trust">
+          <div class="hero-trust-item">
+            <span class="hero-trust-stars">&#9733;&#9733;&#9733;&#9733;&#9733;</span>
+            <span>Rated by students</span>
+          </div>
+          <div class="hero-trust-divider"></div>
+          <div class="hero-trust-item">
+            <span class="hero-trust-number">500+</span>
+            <span>Players Coached</span>
+          </div>
+          <div class="hero-trust-divider"></div>
+          <div class="hero-trust-item">
+            <span class="hero-trust-number">98%</span>
+            <span>Satisfaction</span>
+          </div>
+        </div>
+        <div class="hero-actions">
+          <a href="https://wa.me/212693140908?text=Hi!%20I'm%20interested%20in%20your%20VALORANT%20coaching.%20I'd%20like%20more%20information." target="_blank" class="btn btn-primary">Contact on WhatsApp</a>
+          <a href="#testimonials" class="btn btn-ghost">View Success Stories</a>
+        </div>
+      </div>
+      <div class="hero-visual">
+        <div class="hero-monitor">
+          <div class="hero-monitor-frame">
+            <div class="hero-monitor-screen">
+              <div class="hero-game-ui">
+                <div class="hero-game-hud-top">
+                  <div class="hero-game-score">
+                    <span class="hero-game-score-left">13</span>
+                    <span class="hero-game-score-sep">:</span>
+                    <span class="hero-game-score-right">9</span>
+                  </div>
+                  <div class="hero-game-map">HAVEN</div>
+                </div>
+                <div class="hero-game-crosshair"></div>
+                <div class="hero-game-hud-bottom">
+                  <div class="hero-game-health">
+                    <div class="hero-game-health-bar"></div>
+                    <span>100</span>
+                  </div>
+                  <div class="hero-game-abilities">
+                    <span></span><span></span><span></span><span></span>
+                  </div>
+                </div>
+              </div>
+            </div>
+          </div>
+          <div class="hero-monitor-stand"></div>
+        </div>
+        <div class="hero-rank-badge">
+          <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><polygon points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2"/></svg>
+          <span>Radiant</span>
+        </div>
+      </div>
+    </div>
+    <div class="scroll-indicator">
+      <span>Scroll</span>
+      <div class="scroll-line"></div>
+    </div>
+  </section>
+
+  <section class="coach" id="coach" aria-label="Meet Your Coach">
+    <div class="coach-glow"></div>
+    <div class="container">
+      <div class="coach-grid">
+        <div class="coach-visual">
+          <div class="coach-avatar-wrap">
+            <div class="coach-avatar">
+              <svg width="80" height="80" viewBox="0 0 24 24" fill="none" stroke="rgba(255,255,255,0.3)" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><path d="M20 21v-2a4 4 0 0 0-4-4H8a4 4 0 0 0-4 4v2"/><circle cx="12" cy="7" r="4"/></svg>
+            </div>
+            <div class="coach-avatar-ring"></div>
+          </div>
+          <div class="coach-rank-badge">
+            <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><polygon points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2"/></svg>
+            Peak Radiant
+          </div>
+        </div>
+        <div class="coach-info">
+          <div class="section-label">Meet Your Coach</div>
+          <h2 class="coach-title">Turning grinders into <span class="gradient-text">Radiant players</span></h2>
+          <p class="coach-subtitle">Every player has untapped potential. My job is to find it, unlock it, and turn it into consistent wins. I've coached 500+ players across VALORANT and CS2 — from Iron to Immortal, Silver to Global Elite.</p>
+          <div class="coach-features">
+            <div class="coach-feature">
+              <div class="coach-feature-icon">
+                <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><polygon points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2"/></svg>
+              </div>
+              <div>
+                <strong>Peak Rank: Radiant</strong>
+                <span>Top 0.03% in VALORANT</span>
+              </div>
+            </div>
+            <div class="coach-feature">
+              <div class="coach-feature-icon">
+                <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M17 21v-2a4 4 0 0 0-4-4H5a4 4 0 0 0-4 4v2"/><circle cx="9" cy="7" r="4"/><path d="M23 21v-2a4 4 0 0 0-3-3.87"/><path d="M16 3.13a4 4 0 0 1 0 7.75"/></svg>
+              </div>
+              <div>
+                <strong>Personalized Coaching</strong>
+                <span>Plans built around YOUR weaknesses</span>
+              </div>
+            </div>
+            <div class="coach-feature">
+              <div class="coach-feature-icon">
+                <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M2 3h6a4 4 0 0 1 4 4v14a3 3 0 0 0-3-3H2z"/><path d="M22 3h-6a4 4 0 0 0-4 4v14a3 3 0 0 1 3-3h7z"/></svg>
+              </div>
+              <div>
+                <strong>VOD Review Analysis</strong>
+                <span>Every round dissected for improvement</span>
+              </div>
+            </div>
+            <div class="coach-feature">
+              <div class="coach-feature-icon">
+                <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="12" cy="12" r="10"/><polygon points="10 8 16 12 10 16 10 8"/></svg>
+              </div>
+              <div>
+                <strong>Live Training Sessions</strong>
+                <span>Real-time feedback during matches</span>
+              </div>
+            </div>
+          </div>
+          <a href="#pricing" class="btn btn-primary coach-cta">Start Your Journey</a>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="results" id="results" aria-label="Proven Results">
+    <div class="container">
+      <div class="results-header">
+        <div class="section-label">Proven Results</div>
+        <h2 class="results-title">Real players. <span class="gradient-text">Real improvement.</span></h2>
+        <p class="results-subtitle">Every rank improvement here is from a real student who put in the work.</p>
+      </div>
+      <div class="results-grid">
+        <div class="results-card">
+          <div class="results-card-top">
+            <div class="results-before">
+              <span class="results-rank-label">Before</span>
+              <span class="results-rank results-rank-low">Iron 2</span>
+            </div>
+            <div class="results-arrow">
+              <svg width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><line x1="5" y1="12" x2="19" y2="12"/><polyline points="12 5 19 12 12 19"/></svg>
+            </div>
+            <div class="results-after">
+              <span class="results-rank-label">After</span>
+              <span class="results-rank results-rank-high">Gold 3</span>
+            </div>
+          </div>
+          <div class="results-card-bottom">
+            <div class="results-stat">
+              <strong>11</strong>
+              <span>Ranks gained</span>
+            </div>
+            <div class="results-stat">
+              <strong>2 weeks</strong>
+              <span>Time</span>
+            </div>
+          </div>
+          <div class="results-card-accent"></div>
+        </div>
+        <div class="results-card">
+          <div class="results-card-top">
+            <div class="results-before">
+              <span class="results-rank-label">Before</span>
+              <span class="results-rank results-rank-low">Silver 1</span>
+            </div>
+            <div class="results-arrow">
+              <svg width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><line x1="5" y1="12" x2="19" y2="12"/><polyline points="12 5 19 12 12 19"/></svg>
+            </div>
+            <div class="results-after">
+              <span class="results-rank-label">After</span>
+              <span class="results-rank results-rank-high">Platinum 1</span>
+            </div>
+          </div>
+          <div class="results-card-bottom">
+            <div class="results-stat">
+              <strong>14</strong>
+              <span>Ranks gained</span>
+            </div>
+            <div class="results-stat">
+              <strong>3 weeks</strong>
+              <span>Time</span>
+            </div>
+          </div>
+          <div class="results-card-accent"></div>
+        </div>
+        <div class="results-card">
+          <div class="results-card-top">
+            <div class="results-before">
+              <span class="results-rank-label">Before</span>
+              <span class="results-rank results-rank-low">Platinum 1</span>
+            </div>
+            <div class="results-arrow">
+              <svg width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><line x1="5" y1="12" x2="19" y2="12"/><polyline points="12 5 19 12 12 19"/></svg>
+            </div>
+            <div class="results-after">
+              <span class="results-rank-label">After</span>
+              <span class="results-rank results-rank-high">Immortal 1</span>
+            </div>
+          </div>
+          <div class="results-card-bottom">
+            <div class="results-stat">
+              <strong>5</strong>
+              <span>Ranks gained</span>
+            </div>
+            <div class="results-stat">
+              <strong>6 weeks</strong>
+              <span>Time</span>
+            </div>
+          </div>
+          <div class="results-card-accent"></div>
+        </div>
+        <div class="results-card">
+          <div class="results-card-top">
+            <div class="results-before">
+              <span class="results-rank-label">Before</span>
+              <span class="results-rank results-rank-low">Immortal 1</span>
+            </div>
+            <div class="results-arrow">
+              <svg width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><line x1="5" y1="12" x2="19" y2="12"/><polyline points="12 5 19 12 12 19"/></svg>
+            </div>
+            <div class="results-after">
+              <span class="results-rank-label">After</span>
+              <span class="results-rank results-rank-high">Radiant</span>
+            </div>
+          </div>
+          <div class="results-card-bottom">
+            <div class="results-stat">
+              <strong>7</strong>
+              <span>Ranks gained</span>
+            </div>
+            <div class="results-stat">
+              <strong>1 month</strong>
+              <span>Time</span>
+            </div>
+          </div>
+          <div class="results-card-accent"></div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="about" id="about" aria-label="About RADIANT">
+    <div class="container">
+      <div class="section-label">About RADIANT</div>
+      <div class="about-grid">
+        <div class="about-text">
+          <h2>We don't just play the game. <span class="gradient-text">We teach it.</span></h2>
+          <p>RADIANT is a coaching platform built by competitive players for competitive players. Whether you're stuck in Silver in VALORANT or hard-stuck Nova in CS2, our structured lessons break down every mechanic, strategy, and mindset shift you need to climb.</p>
+          <p>Our coaches are Radiant-ranked VALORANT players and Global Elite CS2 veterans with thousands of hours of competitive experience. We don't give vague tips — we give you the exact systems that work.</p>
+        </div>
+        <div class="about-stats">
+          <div class="stat-card">
+            <span class="stat-number" data-target="2400">0</span>
+            <span class="stat-plus">+</span>
+            <span class="stat-label">Students Coached</span>
+          </div>
+          <div class="stat-card">
+            <span class="stat-number" data-target="96">0</span>
+            <span class="stat-plus">%</span>
+            <span class="stat-label">Rank Improvement</span>
+          </div>
+          <div class="stat-card">
+            <span class="stat-number" data-target="500">0</span>
+            <span class="stat-plus">+</span>
+            <span class="stat-label">Hours of Content</span>
+          </div>
+          <div class="stat-card">
+            <span class="stat-number" data-target="15">0</span>
+            <span class="stat-plus"></span>
+            <span class="stat-label">Pro Coaches</span>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="services" id="services" aria-label="Coaching Services">
+    <div class="container">
+      <div class="section-label">Coaching Services</div>
+      <h2 class="section-title">How We Coach</h2>
+      <div class="services-grid">
+        <div class="service-card">
+          <div class="service-icon">
+            <svg width="32" height="32" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="12" cy="12" r="10"/><circle cx="12" cy="12" r="6"/><circle cx="12" cy="12" r="2"/></svg>
+          </div>
+          <h3>Aim Training</h3>
+          <p>Custom aim routines for VALORANT and CS2. Crosshair placement, flick shots, tracking, and spray patterns broken down step by step.</p>
+          <span class="service-arrow">&rarr;</span>
+        </div>
+        <div class="service-card">
+          <div class="service-icon">
+            <svg width="32" height="32" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M2 3h6a4 4 0 0 1 4 4v14a3 3 0 0 0-3-3H2z"/><path d="M22 3h-6a4 4 0 0 0-4 4v14a3 3 0 0 1 3-3h7z"/></svg>
+          </div>
+          <h3>VOD Review</h3>
+          <p>Send us your matches and we'll analyze every round — positioning, utility usage, decision-making, and economy mistakes.</p>
+          <span class="service-arrow">&rarr;</span>
+        </div>
+        <div class="service-card">
+          <div class="service-icon">
+            <svg width="32" height="32" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M17 21v-2a4 4 0 0 0-4-4H5a4 4 0 0 0-4 4v2"/><circle cx="9" cy="7" r="4"/><path d="M23 21v-2a4 4 0 0 0-3-3.87"/><path d="M16 3.13a4 4 0 0 1 0 7.75"/></svg>
+          </div>
+          <h3>1-on-1 Coaching</h3>
+          <p>Live sessions with a Radiant or Global Elite coach. Real-time feedback, live game analysis, and a personalized improvement plan.</p>
+          <span class="service-arrow">&rarr;</span>
+        </div>
+        <div class="service-card">
+          <div class="service-icon">
+            <svg width="32" height="32" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><polygon points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2"/></svg>
+          </div>
+          <h3>Rank Guarantee</h3>
+          <p>Follow our system and climb or get extra coaching free. We're that confident in our methods for both VALORANT and CS2.</p>
+          <span class="service-arrow">&rarr;</span>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="pricing" id="pricing" aria-label="Pricing Plans">
+    <div class="container">
+      <div class="section-label">Pricing</div>
+      <h2 class="section-title">Choose Your Plan</h2>
+      <p class="pricing-subtitle">Start free, upgrade when you're ready. Cancel anytime.</p>
+      <div class="pricing-grid">
+        <div class="pricing-card">
+          <div class="pricing-card-header">
+            <span class="pricing-tag">Starter</span>
+            <div class="pricing-price">
+              <span class="pricing-currency">&euro;</span>
+              <span class="pricing-amount">0</span>
+            </div>
+            <span class="pricing-period">3 Days Free Trial</span>
+          </div>
+          <ul class="pricing-features">
+            <li class="pricing-feature included">
+              <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3"><polyline points="20 6 9 17 4 12"/></svg>
+              Access all VALORANT & CS2 lessons
+            </li>
+            <li class="pricing-feature included">
+              <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3"><polyline points="20 6 9 17 4 12"/></svg>
+              Basic aim training routines
+            </li>
+            <li class="pricing-feature included">
+              <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3"><polyline points="20 6 9 17 4 12"/></svg>
+              Community Discord access
+            </li>
+            <li class="pricing-feature excluded">
+              <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><line x1="18" y1="6" x2="6" y2="18"/><line x1="6" y1="6" x2="18" y2="18"/></svg>
+              1-on-1 coaching sessions
+            </li>
+            <li class="pricing-feature excluded">
+              <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><line x1="18" y1="6" x2="6" y2="18"/><line x1="6" y1="6" x2="18" y2="18"/></svg>
+              VOD review
+            </li>
+          </ul>
+          <a href="https://wa.me/212693140908?text=Hi!%20I'm%20interested%20in%20your%20VALORANT%20coaching.%20I'd%20like%20to%20start%20the%20Starter%20plan." target="_blank" class="btn btn-ghost btn-full">Contact on WhatsApp</a>
+        </div>
+
+        <div class="pricing-card">
+          <div class="pricing-card-header">
+            <span class="pricing-tag">Weekly</span>
+            <div class="pricing-price">
+              <span class="pricing-currency">&euro;</span>
+              <span class="pricing-amount">30</span>
+            </div>
+            <span class="pricing-period">7 Days Access</span>
+          </div>
+          <ul class="pricing-features">
+            <li class="pricing-feature included">
+              <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3"><polyline points="20 6 9 17 4 12"/></svg>
+              All VALORANT & CS2 courses
+            </li>
+            <li class="pricing-feature included">
+              <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3"><polyline points="20 6 9 17 4 12"/></svg>
+              Advanced aim & utility drills
+            </li>
+            <li class="pricing-feature included">
+              <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3"><polyline points="20 6 9 17 4 12"/></svg>
+              2 VOD reviews per week
+            </li>
+            <li class="pricing-feature included">
+              <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3"><polyline points="20 6 9 17 4 12"/></svg>
+              Priority Discord support
+            </li>
+            <li class="pricing-feature excluded">
+              <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><line x1="18" y1="6" x2="6" y2="18"/><line x1="6" y1="6" x2="18" y2="18"/></svg>
+              1-on-1 live coaching
+            </li>
+          </ul>
+          <a href="https://wa.me/212693140908?text=Hi!%20I'm%20interested%20in%20your%20VALORANT%20coaching.%20I'd%20like%20to%20start%20the%20Weekly%20plan." target="_blank" class="btn btn-ghost btn-full">Contact on WhatsApp</a>
+        </div>
+
+        <div class="pricing-card pricing-card--featured">
+          <div class="pricing-badge">Most Popular</div>
+          <div class="pricing-card-header">
+            <span class="pricing-tag">Monthly</span>
+            <div class="pricing-price">
+              <span class="pricing-currency">&euro;</span>
+              <span class="pricing-amount">90</span>
+            </div>
+            <span class="pricing-period">1 Month Access</span>
+          </div>
+          <ul class="pricing-features">
+            <li class="pricing-feature included">
+              <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3"><polyline points="20 6 9 17 4 12"/></svg>
+              Everything in Weekly
+            </li>
+            <li class="pricing-feature included">
+              <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3"><polyline points="20 6 9 17 4 12"/></svg>
+              Unlimited VOD reviews
+            </li>
+            <li class="pricing-feature included">
+              <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3"><polyline points="20 6 9 17 4 12"/></svg>
+              4x 1-on-1 coaching sessions
+            </li>
+            <li class="pricing-feature included">
+              <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3"><polyline points="20 6 9 17 4 12"/></svg>
+              Personalized improvement plan
+            </li>
+            <li class="pricing-feature included">
+              <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3"><polyline points="20 6 9 17 4 12"/></svg>
+              Rank guarantee program
+            </li>
+          </ul>
+          <a href="https://wa.me/212693140908?text=Hi!%20I'm%20interested%20in%20your%20VALORANT%20coaching.%20I'd%20like%20to%20start%20the%20Monthly%20plan." target="_blank" class="btn btn-primary btn-full">Contact on WhatsApp</a>
+        </div>
+
+        <div class="pricing-card pricing-card--premium">
+          <div class="pricing-card-header">
+            <span class="pricing-tag pricing-tag--premium">Lifetime</span>
+            <div class="pricing-price">
+              <span class="pricing-currency">&euro;</span>
+              <span class="pricing-amount">900</span>
+            </div>
+            <span class="pricing-period">Unlimited Access</span>
+          </div>
+          <ul class="pricing-features">
+            <li class="pricing-feature included">
+              <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3"><polyline points="20 6 9 17 4 12"/></svg>
+              Everything in Monthly
+            </li>
+            <li class="pricing-feature included">
+              <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3"><polyline points="20 6 9 17 4 12"/></svg>
+              Lifetime access to all content
+            </li>
+            <li class="pricing-feature included">
+              <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3"><polyline points="20 6 9 17 4 12"/></svg>
+              Unlimited 1-on-1 sessions
+            </li>
+            <li class="pricing-feature included">
+              <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3"><polyline points="20 6 9 17 4 12"/></svg>
+              Team/5-stack coaching
+            </li>
+            <li class="pricing-feature included">
+              <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3"><polyline points="20 6 9 17 4 12"/></svg>
+              Pro player mentor matching
+            </li>
+          </ul>
+          <a href="https://wa.me/212693140908?text=Hi!%20I'm%20interested%20in%20your%20VALORANT%20coaching.%20I'd%20like%20to%20start%20the%20Lifetime%20plan." target="_blank" class="btn btn-gold btn-full">Contact on WhatsApp</a>
+        </div>
+      </div>
+      <div class="pricing-note">
+        <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="10"/><line x1="12" y1="16" x2="12" y2="12"/><line x1="12" y1="8" x2="12.01" y2="8"/></svg>
+        <span>Online payments are coming soon. For now, all coaching sessions can be booked instantly through WhatsApp.</span>
+      </div>
+    </div>
+  </section>
+
+  <section class="testimonials" id="testimonials" aria-label="Student Reviews">
+    <div class="container">
+      <div class="section-label">Student Reviews</div>
+      <h2 class="section-title">Climbers Love RADIANT</h2>
+      <div class="testimonials-grid">
+        <div class="testimonial-card">
+          <div class="testimonial-stars">&#9733;&#9733;&#9733;&#9733;&#9733;</div>
+          <p>"I was hardstuck Iron 3 in VALORANT for 6 months. After 3 weeks of RADIANT coaching I hit Gold. The crosshair placement lessons alone were worth it."</p>
+          <div class="testimonial-author">
+            <div class="testimonial-avatar" style="background: linear-gradient(135deg, #ff4655, #bd3944);">MK</div>
+            <div>
+              <strong>Marco K.</strong>
+              <span>Iron 3 &rarr; Gold 2 | VALORANT</span>
+            </div>
+          </div>
+        </div>
+        <div class="testimonial-card">
+          <div class="testimonial-stars">&#9733;&#9733;&#9733;&#9733;&#9733;</div>
+          <p>"The CS2 economy guide and AWP positioning course completely changed how I play. Went from MG2 to LEM in two months. 10/10 coaching."</p>
+          <div class="testimonial-author">
+            <div class="testimonial-avatar" style="background: linear-gradient(135deg, #f59e0b, #d97706);">SL</div>
+            <div>
+              <strong>Sami L.</strong>
+              <span>MG2 &rarr; LEM | CS2</span>
+            </div>
+          </div>
+        </div>
+        <div class="testimonial-card">
+          <div class="testimonial-stars">&#9733;&#9733;&#9733;&#9733;&#9733;</div>
+          <p>"The VOD review was insane. My coach pointed out mistakes I never even noticed. My K/D went from 0.8 to 1.4 in one act. Best investment I've made."</p>
+          <div class="testimonial-author">
+            <div class="testimonial-avatar" style="background: linear-gradient(135deg, #06b6d4, #0891b2);">JR</div>
+            <div>
+              <strong>Jessica R.</strong>
+              <span>Silver 1 &rarr; Diamond 1 | VALORANT</span>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="faq" id="faq" aria-label="Frequently Asked Questions">
+    <div class="container">
+      <div class="faq-header">
+        <div class="section-label">FAQ</div>
+        <h2 class="faq-title">Got questions? <span class="gradient-text">I've got answers.</span></h2>
+      </div>
+      <div class="faq-list">
+        <div class="faq-item">
+          <button class="faq-question" aria-expanded="false">
+            <span>How does the coaching work?</span>
+            <svg class="faq-chevron" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><polyline points="6 9 12 15 18 9"/></svg>
+          </button>
+          <div class="faq-answer">
+            <p>We start with a placement session where I review your gameplay and identify key areas to improve. From there, I build a personalized training plan. Sessions are held via Discord screen share — we review VODs together, play ranked matches in real-time, and I give you live feedback on positioning, utility usage, crosshair placement, and decision making.</p>
+          </div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-question" aria-expanded="false">
+            <span>What games do you coach?</span>
+            <svg class="faq-chevron" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><polyline points="6 9 12 15 18 9"/></svg>
+          </button>
+          <div class="faq-answer">
+            <p>I specialize in tactical FPS games — primarily VALORANT and CS2. Both games share core concepts like crosshair placement, utility usage, economy management, and game sense. Whether you're stuck in Iron or trying to hit Immortal, the fundamentals apply at every level.</p>
+          </div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-question" aria-expanded="false">
+            <span>How many sessions until I see improvement?</span>
+            <svg class="faq-chevron" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><polyline points="6 9 12 15 18 9"/></svg>
+          </button>
+          <div class="faq-answer">
+            <p>Most students see noticeable improvement within 1-2 weeks. Rank gains typically start after 3-5 sessions, depending on your starting point and how much practice you put in between sessions. Coaching accelerates the process, but your commitment to improvement is what makes it stick.</p>
+          </div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-question" aria-expanded="false">
+            <span>Do you offer VOD reviews?</span>
+            <svg class="faq-chevron" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><polyline points="6 9 12 15 18 9"/></svg>
+          </button>
+          <div class="faq-answer">
+            <p>Yes — VOD review is a core part of every coaching plan. I analyze your matches round by round, identifying mistakes in positioning, timing, utility, and decision making. You'll receive a detailed breakdown with specific, actionable steps to fix your habits and climb faster.</p>
+          </div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-question" aria-expanded="false">
+            <span>What's the difference between Weekly, Monthly, and Lifetime?</span>
+            <svg class="faq-chevron" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><polyline points="6 9 12 15 18 9"/></svg>
+          </button>
+          <div class="faq-answer">
+            <p><strong>Weekly (€30/7 days)</strong> — Perfect for a focused improvement sprint. Includes 3 live sessions, VOD reviews, and a custom training plan.<br><br><strong>Monthly (€90/month)</strong> — Best value. Unlimited sessions, daily feedback, priority scheduling, and a personal improvement tracker.<br><br><strong>Lifetime (€900)</strong> — One-time payment for permanent access. Everything in Monthly, forever. No recurring fees.</p>
+          </div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-question" aria-expanded="false">
+            <span>Can I get a refund if I'm not satisfied?</span>
+            <svg class="faq-chevron" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><polyline points="6 9 12 15 18 9"/></svg>
+          </button>
+          <div class="faq-answer">
+            <p>Yes. If you're not happy with your first session, I offer a full refund — no questions asked. My goal is to make sure you feel confident in the value you're getting before committing to a full plan.</p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="contact" id="contact" aria-label="Contact Us">
+    <div class="container">
+      <div class="section-label">Contact</div>
+      <h2 class="section-title">Ready to Climb?</h2>
+      <div class="contact-grid">
+        <div class="contact-info">
+          <p>Whether you're stuck in a rank, want to switch from VALORANT to CS2 (or vice versa), or need a team coaching session — reach out. We reply within 24 hours.</p>
+          <div class="contact-details">
+            <div class="contact-detail" data-copy="tobaskuji@gmail.com" tabindex="0" role="button" aria-label="Copy email to clipboard">
+              <span class="contact-detail-label">Email</span>
+              <a href="mailto:tobaskuji@gmail.com">tobaskuji@gmail.com</a>
+              <svg class="copy-icon" width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="9" y="9" width="13" height="13" rx="2"/><path d="M5 15H4a2 2 0 0 1-2-2V4a2 2 0 0 1 2-2h9a2 2 0 0 1 2 2v1"/></svg>
+              <span class="copy-toast">Copied!</span>
+            </div>
+            <div class="contact-detail" data-copy="@cristofazin" tabindex="0" role="button" aria-label="Copy Discord to clipboard">
+              <span class="contact-detail-label">Discord</span>
+              <a href="#">@cristofazin</a>
+              <svg class="copy-icon" width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="9" y="9" width="13" height="13" rx="2"/><path d="M5 15H4a2 2 0 0 1-2-2V4a2 2 0 0 1 2-2h9a2 2 0 0 1 2 2v1"/></svg>
+              <span class="copy-toast">Copied!</span>
+            </div>
+            <div class="contact-detail">
+              <span class="contact-detail-label">Platforms</span>
+              <span>VALORANT & CS2</span>
+            </div>
+          </div>
+          <div class="social-links">
+            <a href="https://instagram.com/cristofazin" target="_blank" class="social-link" aria-label="Instagram">
+              <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="2" y="2" width="20" height="20" rx="5"/><circle cx="12" cy="12" r="5"/><circle cx="17.5" cy="6.5" r="1.5"/></svg>
+            </a>
+            <a href="https://wa.me/212693140908" target="_blank" class="social-link" aria-label="WhatsApp">
+              <svg width="22" height="22" viewBox="0 0 24 24" fill="currentColor"><path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 01-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 01-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 012.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0012.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 005.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 00-3.48-8.413z"/></svg>
+            </a>
+            <a href="https://youtube.com/@cristofazin" target="_blank" class="social-link" aria-label="YouTube">
+              <svg width="22" height="22" viewBox="0 0 24 24" fill="currentColor"><path d="M23.498 6.186a3.016 3.016 0 0 0-2.122-2.136C19.505 3.545 12 3.545 12 3.545s-7.505 0-9.377.505A3.017 3.017 0 0 0 .502 6.186C0 8.07 0 12 0 12s0 3.93.502 5.814a3.016 3.016 0 0 0 2.122 2.136c1.871.505 9.376.505 9.376.505s7.505 0 9.377-.505a3.015 3.015 0 0 0 2.122-2.136C24 15.93 24 12 24 12s0-3.93-.502-5.814zM9.545 15.568V8.432L15.818 12l-6.273 3.568z"/></svg>
+            </a>
+          </div>
+        </div>
+        <form class="contact-form" id="contactForm">
+          <div class="form-row">
+            <div class="form-group">
+              <label for="name">IGN (In-Game Name)</label>
+              <input type="text" id="name" name="name" placeholder="Your IGN" required>
+            </div>
+            <div class="form-group">
+              <label for="email">Email</label>
+              <input type="email" id="email" name="email" placeholder="you@example.com" required>
+            </div>
+          </div>
+          <div class="form-group">
+            <label for="subject">Game & Current Rank</label>
+            <input type="text" id="subject" name="subject" placeholder="e.g. VALORANT Gold 3 / CS2 Nova 4" required>
+          </div>
+          <div class="form-group">
+            <label for="message">What do you need help with?</label>
+            <textarea id="message" name="message" rows="5" placeholder="Tell us about your goals, what rank you want to reach, and what you struggle with most..." required></textarea>
+          </div>
+          <a href="https://wa.me/212693140908?text=Hi!%20I'm%20interested%20in%20your%20VALORANT%20coaching.%20I'd%20like%20more%20information." target="_blank" class="btn btn-primary btn-full" style="text-align:center;">Contact on WhatsApp</a>
+        </form>
+      </div>
+    </div>
+  </section>
+  </main>
+
+  <footer class="footer" role="contentinfo">
+    <div class="container">
+      <div class="footer-top">
+        <div class="footer-brand">
+          <a href="#" class="logo">
+            <span class="logo-text"><span class="logo-gold">RADI</span><span class="logo-white">ANT</span></span>
+          </a>
+          <p>Master VALORANT & CS2. From Iron to Radiant, Silver to Global.</p>
+        </div>
+        <div class="footer-links">
+          <a href="#home">Home</a>
+          <a href="#about">About</a>
+          <a href="#services">Coaching</a>
+          <a href="#pricing">Pricing</a>
+          <a href="#contact">Contact</a>
+        </div>
+      </div>
+      <div class="footer-bottom">
+        <p>&copy; 2026 RADIANT. All rights reserved.</p>
+      </div>
+    </div>
+  </footer>
+
+  <!-- Premium Payment Modal -->
+  <div class="payment-overlay" id="paymentOverlay" role="dialog" aria-modal="true" aria-label="Payment">
+    <div class="payment-page">
+      <!-- Top Bar -->
+      <div class="pay-topbar">
+        <a href="#" class="logo" aria-label="RADIANT home">
+          <span class="logo-text"><span class="logo-gold">RADI</span><span class="logo-white">ANT</span></span>
+        </a>
+        <button class="payment-close" id="paymentClose" aria-label="Close payment">
+          <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><line x1="18" y1="6" x2="6" y2="18"/><line x1="6" y1="6" x2="18" y2="18"/></svg>
+        </button>
+      </div>
+
+      <!-- Step Indicator -->
+      <div class="pay-steps">
+        <div class="pay-step active" data-step="1">
+          <span class="pay-step-num">1</span>
+          <span class="pay-step-label">Account</span>
+        </div>
+        <div class="pay-step-line"></div>
+        <div class="pay-step" data-step="2">
+          <span class="pay-step-num">2</span>
+          <span class="pay-step-label">Plan</span>
+        </div>
+        <div class="pay-step-line"></div>
+        <div class="pay-step" data-step="3">
+          <span class="pay-step-num">3</span>
+          <span class="pay-step-label">Payment</span>
+        </div>
+      </div>
+
+      <!-- Step 1: Account -->
+      <div class="pay-view active" id="payStep1">
+        <div class="pay-card">
+          <h2>Create your account</h2>
+          <p class="pay-subtitle">Enter your details to get started</p>
+          <div class="pay-form">
+            <div class="pay-field" data-validate="name">
+              <label>Full Name</label>
+              <input type="text" id="pay-name" placeholder="John Doe" required>
+              <span class="pay-error">Please enter your full name</span>
+            </div>
+            <div class="pay-field" data-validate="email">
+              <label>Email Address</label>
+              <input type="email" id="pay-email" placeholder="you@example.com" required>
+              <span class="pay-error">Please enter a valid email</span>
+            </div>
+            <div class="pay-field" data-validate="ign">
+              <label>IGN (In-Game Name)</label>
+              <input type="text" id="pay-ign" placeholder="Your VALORANT or CS2 name" required>
+              <span class="pay-error">Please enter your in-game name</span>
+            </div>
+            <div class="pay-field" data-validate="game">
+              <label>Primary Game</label>
+              <div class="pay-game-select">
+                <label class="pay-game-option">
+                  <input type="radio" name="game" value="valorant" required>
+                  <span class="pay-game-box">
+                    <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><polygon points="12 2 22 8.5 22 15.5 12 22 2 15.5 2 8.5"/></svg>
+                    VALORANT
+                  </span>
+                </label>
+                <label class="pay-game-option">
+                  <input type="radio" name="game" value="cs2">
+                  <span class="pay-game-box">
+                    <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="12" cy="12" r="10"/><circle cx="12" cy="12" r="4"/></svg>
+                    CS2
+                  </span>
+                </label>
+                <label class="pay-game-option">
+                  <input type="radio" name="game" value="both">
+                  <span class="pay-game-box">
+                    <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="2" y="3" width="20" height="14" rx="2"/><line x1="8" y1="21" x2="16" y2="21"/><line x1="12" y1="17" x2="12" y2="21"/></svg>
+                    Both
+                  </span>
+                </label>
+              </div>
+              <span class="pay-error">Please select a game</span>
+            </div>
+            <button class="pay-btn pay-btn-continue" onclick="payGoStep(2)">Continue</button>
+          </div>
+        </div>
+      </div>
+
+      <!-- Step 2: Plan -->
+      <div class="pay-view" id="payStep2">
+        <div class="pay-card">
+          <h2>Choose your plan</h2>
+          <p class="pay-subtitle">No commitment. Cancel anytime.</p>
+          <div class="pay-plan-list" data-validate="plan">
+            <label class="pay-plan-option">
+              <input type="radio" name="plan" value="Starter" data-price="0" data-period="3 Days Free Trial">
+              <span class="pay-plan-box">
+                <span class="pay-plan-info">
+                  <span class="pay-plan-name">Starter</span>
+                  <span class="pay-plan-desc">3 Days Free Trial</span>
+                </span>
+                <span class="pay-plan-price">&euro;0</span>
+              </span>
+            </label>
+            <label class="pay-plan-option">
+              <input type="radio" name="plan" value="Weekly" data-price="30" data-period="7 Days Access">
+              <span class="pay-plan-box">
+                <span class="pay-plan-info">
+                  <span class="pay-plan-name">Weekly</span>
+                  <span class="pay-plan-desc">7 Days Access</span>
+                </span>
+                <span class="pay-plan-price">&euro;30</span>
+              </span>
+            </label>
+            <label class="pay-plan-option">
+              <input type="radio" name="plan" value="Monthly" data-price="90" data-period="1 Month Access" checked>
+              <span class="pay-plan-box">
+                <span class="pay-plan-info">
+                  <span class="pay-plan-name">Monthly</span>
+                  <span class="pay-plan-desc">1 Month Access</span>
+                </span>
+                <span class="pay-plan-price">&euro;90</span>
+              </span>
+            </label>
+            <label class="pay-plan-option">
+              <input type="radio" name="plan" value="Lifetime" data-price="900" data-period="Unlimited Access">
+              <span class="pay-plan-box">
+                <span class="pay-plan-info">
+                  <span class="pay-plan-name">Lifetime</span>
+                  <span class="pay-plan-desc">Unlimited Access</span>
+                </span>
+                <span class="pay-plan-price">&euro;900</span>
+              </span>
+            </label>
+            <span class="pay-error pay-error-plan">Please select a plan</span>
+          </div>
+          <div class="pay-btn-row">
+            <button class="pay-btn-back" onclick="payGoStep(1)">Back</button>
+            <button class="pay-btn pay-btn-continue" onclick="payGoStep(3)">Continue</button>
+          </div>
+        </div>
+      </div>
+
+      <!-- Step 3: Payment -->
+      <div class="pay-view" id="payStep3">
+        <div class="pay-card">
+          <h2>Set up payment</h2>
+          <p class="pay-subtitle" id="payStep3Subtitle">You won't be charged until your next billing date.</p>
+
+          <!-- Payment Method Tabs -->
+          <div class="pay-method-tabs">
+            <button class="pay-method-tab active" data-method="card" onclick="paySwitchMethod('card')">
+              <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="1" y="4" width="22" height="16" rx="2"/><line x1="1" y1="10" x2="23" y2="10"/></svg>
+              Card
+            </button>
+            <button class="pay-method-tab" data-method="paypal" onclick="paySwitchMethod('paypal')">
+              <svg width="20" height="20" viewBox="0 0 24 24" fill="currentColor"><path d="M7.076 21.337H2.47a.641.641 0 0 1-.633-.74L4.944.901C5.026.382 5.474 0 5.998 0h7.46c2.57 0 4.578.543 5.69 1.81 1.01 1.15 1.304 2.42 1.012 4.287-.023.143-.047.288-.077.437-.983 5.05-4.349 6.797-8.647 6.797h-2.19c-.524 0-.968.382-1.05.9l-1.12 7.106z"/></svg>
+              PayPal
+            </button>
+            <button class="pay-method-tab" data-method="gift" onclick="paySwitchMethod('gift')">
+              <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><polyline points="20 12 20 22 4 22 4 12"/><rect x="2" y="7" width="20" height="5"/><line x1="12" y1="22" x2="12" y2="7"/><path d="M12 7H7.5a2.5 2.5 0 0 1 0-5C11 2 12 7 12 7z"/><path d="M12 7h4.5a2.5 2.5 0 0 0 0-5C13 2 12 7 12 7z"/></svg>
+              Gift Card
+            </button>
+          </div>
+
+          <!-- Card Method -->
+          <div class="pay-method-content active" id="payMethodCard">
+            <div class="pay-card-preview" id="payCardPreview">
+              <div class="pay-card-chip"></div>
+              <div class="pay-card-number" id="payCardDisplay">&bull;&bull;&bull;&bull; &bull;&bull;&bull;&bull; &bull;&bull;&bull;&bull; &bull;&bull;&bull;&bull;</div>
+              <div class="pay-card-bottom">
+                <div>
+                  <span class="pay-card-label">Card Holder</span>
+                  <span class="pay-card-value" id="payCardName">YOUR NAME</span>
+                </div>
+                <div>
+                  <span class="pay-card-label">Expires</span>
+                  <span class="pay-card-value" id="payCardExpiry">MM/YY</span>
+                </div>
+              </div>
+            </div>
+            <div class="pay-form">
+              <div class="pay-field" data-validate="card">
+                <label>Card Number</label>
+                <input type="text" id="pay-card" placeholder="1234 5678 9012 3456" maxlength="19" required>
+                <span class="pay-error">Please enter a valid card number</span>
+              </div>
+              <div class="pay-field-row">
+                <div class="pay-field" data-validate="expiry">
+                  <label>Expiry Date</label>
+                  <input type="text" id="pay-expiry" placeholder="MM/YY" maxlength="5" required>
+                  <span class="pay-error">Required</span>
+                </div>
+                <div class="pay-field" data-validate="cvv">
+                  <label>CVV</label>
+                  <input type="text" id="pay-cvv" placeholder="123" maxlength="4" required>
+                  <span class="pay-error">Required</span>
+                </div>
+              </div>
+              <div class="pay-field" data-validate="namecard">
+                <label>Cardholder Name</label>
+                <input type="text" id="pay-namecard" placeholder="JOHN DOE" required>
+                <span class="pay-error">Please enter the cardholder name</span>
+              </div>
+            </div>
+          </div>
+
+          <!-- PayPal Method -->
+          <div class="pay-method-content" id="payMethodPaypal">
+            <div class="pay-alt-method">
+              <svg width="48" height="48" viewBox="0 0 24 24" fill="#003087"><path d="M7.076 21.337H2.47a.641.641 0 0 1-.633-.74L4.944.901C5.026.382 5.474 0 5.998 0h7.46c2.57 0 4.578.543 5.69 1.81 1.01 1.15 1.304 2.42 1.012 4.287-.023.143-.047.288-.077.437-.983 5.05-4.349 6.797-8.647 6.797h-2.19c-.524 0-.968.382-1.05.9l-1.12 7.106z"/></svg>
+              <h3>Pay with PayPal</h3>
+              <p>You'll be redirected to PayPal to complete your purchase securely.</p>
+            </div>
+          </div>
+
+          <!-- Gift Card Method -->
+          <div class="pay-method-content" id="payMethodGift">
+            <div class="pay-form">
+              <div class="pay-field" data-validate="gift">
+                <label>Gift Card Code</label>
+                <input type="text" id="pay-gift" placeholder="XXXX-XXXX-XXXX-XXXX" maxlength="19">
+                <span class="pay-error">Please enter a valid gift card code</span>
+              </div>
+              <p class="pay-gift-note">Enter the code from your RADIANT gift card.</p>
+            </div>
+          </div>
+
+          <!-- Order Summary -->
+          <div class="pay-order">
+            <div class="pay-order-row">
+              <span>Plan</span>
+              <span id="payOrderPlan">Monthly</span>
+            </div>
+            <div class="pay-order-row">
+              <span>Billing</span>
+              <span id="payOrderPeriod">1 Month Access</span>
+            </div>
+            <div class="pay-order-row pay-order-total">
+              <span>Due today</span>
+              <span id="payOrderTotal">&euro;90</span>
+            </div>
+          </div>
+
+          <div class="pay-btn-row">
+            <button class="pay-btn-back" onclick="payGoStep(2)">Back</button>
+            <button class="pay-btn pay-btn-submit" id="paySubmitBtn" onclick="payProcess()">
+              <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="3" y="11" width="18" height="11" rx="2"/><path d="M7 11V7a5 5 0 0 1 10 0v4"/></svg>
+              <span>Start Membership</span>
+            </button>
+          </div>
+
+          <div class="pay-terms">
+            <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="3" y="11" width="18" height="11" rx="2"/><path d="M7 11V7a5 5 0 0 1 10 0v4"/></svg>
+            Secured with 256-bit SSL encryption. By starting membership, you agree to our <a href="#">Terms of Service</a> and <a href="#">Privacy Policy</a>.
+          </div>
+        </div>
+      </div>
+
+      <!-- Success View -->
+      <div class="pay-view" id="paySuccess">
+        <div class="pay-card pay-success-card">
+          <div class="pay-success-icon">
+            <svg width="80" height="80" viewBox="0 0 24 24" fill="none" stroke-width="2" class="pay-success-svg">
+              <circle cx="12" cy="12" r="10" stroke="#e53935"/>
+              <polyline points="8 12 11 15 16 9" stroke="#e53935"/>
+            </svg>
+          </div>
+          <h2>Welcome to RADIANT!</h2>
+          <p>Your membership is now active. Check your email for login details and your personalized improvement plan.</p>
+          <button class="pay-btn" onclick="closePayment()">Start Learning</button>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
